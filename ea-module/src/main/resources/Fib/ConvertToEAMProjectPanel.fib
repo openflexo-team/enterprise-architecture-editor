@@ -31,7 +31,7 @@
     <Localized id="27" lang="French" value="Donnez à votre projet la nature &quot;Enterprise Architecture&quot;" key="convert_your_project" />
     <Localized id="28" lang="English" value="Label" key="label" />
     <Localized id="29" lang="Dutch" value="Label" key="label" />
-    <Localized id="30" lang="French" value="label" key="label" />
+    <Localized id="30" lang="French" value="Libellé" key="label" />
     <Localized id="31" lang="English" value="Gives your project &quot;Enterprise Architecture&quot; nature" key="gives_your_project_enterprise_architecture_nature" />
     <Localized id="32" lang="Dutch" value="gives_your_project_enterprise_architecture_nature" key="gives_your_project_enterprise_architecture_nature" />
     <Localized id="33" lang="French" value="Donnez à votre projet la nature &quot;Enterprise Architecture&quot;" key="gives_your_project_enterprise_architecture_nature" />

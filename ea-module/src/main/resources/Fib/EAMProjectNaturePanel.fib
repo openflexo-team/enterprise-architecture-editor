@@ -78,7 +78,7 @@
 			key="free_model" />
 		<Localized id="23" lang="Dutch" value="free_model"
 			key="free_model" />
-		<Localized id="24" lang="French" value="free_model"
+		<Localized id="24" lang="French" value="Modèle libre"
 			key="free_model" />
 	</LocalizedDictionary>
 	<FIBVariable id="25"
