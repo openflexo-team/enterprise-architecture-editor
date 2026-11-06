@@ -12,10 +12,10 @@
   </Panel>
   <LocalizedDictionary id="9">
     <Localized id="10" lang="English" value="New project" key="new_project" />
-    <Localized id="11" lang="Dutch" value="new_project" key="new_project" />
+    <Localized id="11" lang="Dutch" value="Nieuw project" key="new_project" />
     <Localized id="12" lang="French" value="Nouveau projet" key="new_project" />
     <Localized id="13" lang="English" value="Open project" key="open_project" />
-    <Localized id="14" lang="Dutch" value="open_project" key="open_project" />
+    <Localized id="14" lang="Dutch" value="Project openen" key="open_project" />
     <Localized id="15" lang="French" value="Ouvrir un projet" key="open_project" />
     <Localized id="16" lang="English" value="&lt;html&gt;&#xA;  &lt;head&gt;&#xA;    &#xA;  &lt;/head&gt;&#xA;  &lt;body&gt;&#xA;    Welcome to the Free Modelling Editor&#xA;  &lt;/body&gt;&#xA;&lt;/html&gt;&#xA;" key="welcome_to _the_free_modelling_editor" />
     <Localized id="17" lang="Dutch" value="&lt;html&gt;&#xA;&lt;head&gt;&#xA;&lt;/head&gt;&#xA;&lt;body&gt;&#xA;welcome_to _the_free_modelling_editor&#xA;&lt;/body&gt;&#xA;&lt;/html&gt;" key="welcome_to _the_free_modelling_editor" />
@@ -24,16 +24,16 @@
     <Localized id="20" lang="Dutch" value="&lt;html&gt;&#xA;&lt;head&gt;&#xA;&lt;/head&gt;&#xA;&lt;body&gt;&#xA;welcome_informations&#xA;&lt;/body&gt;&#xA;&lt;/html&gt;" key="welcome_informations" />
     <Localized id="21" lang="French" value="&lt;html&gt;&#xA;  &lt;head&gt;&#xA;    &#xA;  &lt;/head&gt;&#xA;  &lt;body&gt;&#xA;    Le module Enterprise Architecture vous permet de mod&amp;#233;liser votre m&amp;#233;tier &amp;#224; &#xA;    partir d&amp;#8217;outils et de formalismes d&amp;#233;di&amp;#233;s.&#xA;&#xA;    &lt;ul&gt;&#xA;      &lt;li&gt;&#xA;        Repr&amp;#233;sentez vos concepts m&amp;#233;tiers&#xA;      &lt;/li&gt;&#xA;      &lt;li&gt;&#xA;        Dessinez vos processus&#xA;      &lt;/li&gt;&#xA;    &lt;/ul&gt;&#xA;    Votre &amp;#233;diteur graphique peut ensuite &amp;#234;tre compl&amp;#233;t&amp;#233; gr&amp;#226;ce aux outils de &#xA;    l'Openflexo Modeler afin de connecter intelligement vos concepts &amp;#224; vos &#xA;    donn&amp;#233;es. Vous ne d&amp;#233;truirerez pas votre project existant en lui donnant la &#xA;    nature &amp;quot;Enterprise Architecture&amp;quot;&#xA;  &lt;/body&gt;&#xA;&lt;/html&gt;&#xA;" key="welcome_informations" />
     <Localized id="22" lang="English" value="Want to work with the &quot;Free Modelling Editor&quot; ?" key="gives_your_project_free_modelling_nature" />
-    <Localized id="23" lang="Dutch" value="gives_your_project_free_modelling_nature" key="gives_your_project_free_modelling_nature" />
+    <Localized id="23" lang="Dutch" value="Wilt u werken met de 'Free Modelling Editor'?" key="gives_your_project_free_modelling_nature" />
     <Localized id="24" lang="French" value="Voulez you travailler avec le &quot;Free Modelling Editor&quot; ?" key="gives_your_project_free_modelling_nature" />
     <Localized id="25" lang="English" value="Gives your project the &quot;Enterprise Architecture&quot; nature" key="convert_your_project" />
-    <Localized id="26" lang="Dutch" value="convert_your_project" key="convert_your_project" />
+    <Localized id="26" lang="Dutch" value="Uw project converteren" key="convert_your_project" />
     <Localized id="27" lang="French" value="Donnez à votre projet la nature &quot;Enterprise Architecture&quot;" key="convert_your_project" />
     <Localized id="28" lang="English" value="Label" key="label" />
     <Localized id="29" lang="Dutch" value="Label" key="label" />
     <Localized id="30" lang="French" value="Libellé" key="label" />
     <Localized id="31" lang="English" value="Gives your project &quot;Enterprise Architecture&quot; nature" key="gives_your_project_enterprise_architecture_nature" />
-    <Localized id="32" lang="Dutch" value="gives_your_project_enterprise_architecture_nature" key="gives_your_project_enterprise_architecture_nature" />
+    <Localized id="32" lang="Dutch" value="Geeft uw project de aard enterprise-architectuur" key="gives_your_project_enterprise_architecture_nature" />
     <Localized id="33" lang="French" value="Donnez à votre projet la nature &quot;Enterprise Architecture&quot;" key="gives_your_project_enterprise_architecture_nature" />
   </LocalizedDictionary>
   <FIBVariable id="34" type="org.openflexo.foundation.FlexoProject" name="data" />
