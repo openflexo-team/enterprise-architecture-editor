@@ -53,7 +53,7 @@ import org.openflexo.gina.swing.view.SwingViewFactory;
 import org.openflexo.localization.FlexoLocalization;
 import org.openflexo.localization.LocalizedDelegate;
 import org.openflexo.module.ModuleLoadingException;
-import org.openflexo.technologyadapter.gina.controller.FMLControlledFIBController;
+import org.openflexo.view.controller.FlexoFIBController;
 
 /**
  * Represents the controller of a FIBComponent in Enterprise Architecture Module
@@ -63,7 +63,7 @@ import org.openflexo.technologyadapter.gina.controller.FMLControlledFIBControlle
  * 
  * @param <T>
  */
-public class EAFIBController extends FMLControlledFIBController {
+public class EAFIBController extends FlexoFIBController {
 
 	private static final Logger logger = Logger.getLogger(EAFIBController.class.getPackage().getName());
 

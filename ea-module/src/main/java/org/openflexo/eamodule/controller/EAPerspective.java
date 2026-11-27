@@ -59,10 +59,6 @@ import org.openflexo.technologyadapter.diagram.controller.DiagramTechnologyAdapt
 import org.openflexo.technologyadapter.diagram.controller.diagrameditor.FMLControlledDiagramEditor;
 import org.openflexo.technologyadapter.diagram.controller.diagrameditor.FMLControlledDiagramModuleView;
 import org.openflexo.technologyadapter.diagram.fml.FMLControlledDiagramVirtualModelInstanceNature;
-import org.openflexo.technologyadapter.gina.fml.FMLControlledFIBFlexoConceptInstanceNature;
-import org.openflexo.technologyadapter.gina.fml.FMLControlledFIBVirtualModelInstanceNature;
-import org.openflexo.technologyadapter.gina.view.FMLControlledFIBFlexoConceptInstanceModuleView;
-import org.openflexo.technologyadapter.gina.view.FMLControlledFIBVirtualModelInstanceModuleView;
 import org.openflexo.view.ModuleView;
 import org.openflexo.view.controller.FlexoController;
 import org.openflexo.view.controller.model.NaturePerspective;
@@ -124,15 +120,9 @@ public class EAPerspective extends NaturePerspective<EAProjectNature> {
 			if (((FMLRTVirtualModelInstance) object).hasNature(FMLControlledDiagramVirtualModelInstanceNature.INSTANCE)) {
 				return true;
 			}
-			if (((FMLRTVirtualModelInstance) object).hasNature(FMLControlledFIBVirtualModelInstanceNature.INSTANCE)) {
-				return true;
-			}
 			return false;
 		}
 		if (object instanceof FlexoConceptInstance) {
-			if (((FlexoConceptInstance) object).hasNature(FMLControlledFIBFlexoConceptInstanceNature.INSTANCE)) {
-				return true;
-			}
 			if (((FlexoConceptInstance) object).getFlexoConcept().getName().equals("Process")) {
 				FMLRTVirtualModelInstance processDiagram = getProcessDiagram((FlexoConceptInstance) object);
 				if (processDiagram != null) {
@@ -155,15 +145,9 @@ public class EAPerspective extends NaturePerspective<EAProjectNature> {
 			if (((FMLRTVirtualModelInstance) object).hasNature(FMLControlledDiagramVirtualModelInstanceNature.INSTANCE)) {
 				return object;
 			}
-			if (((FMLRTVirtualModelInstance) object).hasNature(FMLControlledFIBVirtualModelInstanceNature.INSTANCE)) {
-				return object;
-			}
 			return null;
 		}
 		if (object instanceof FlexoConceptInstance) {
-			if (((FlexoConceptInstance) object).hasNature(FMLControlledFIBFlexoConceptInstanceNature.INSTANCE)) {
-				return object;
-			}
 			if (((FlexoConceptInstance) object).getFlexoConcept().getName().equals("Process")) {
 				FMLRTVirtualModelInstance processDiagram = getProcessDiagram((FlexoConceptInstance) object);
 				if (processDiagram != null) {
@@ -232,12 +216,6 @@ public class EAPerspective extends NaturePerspective<EAProjectNature> {
 		if (object instanceof EAProjectNature) {
 			return new EAMProjectNatureModuleView((EAProjectNature) object, getController(), this);
 		}
-		if (object instanceof BPMNVirtualModelInstance) {
-			FMLRTVirtualModelInstance vmi = ((BPMNVirtualModelInstance) object).getAccessedVirtualModelInstance();
-			if (vmi != null && vmi.hasNature(FMLControlledFIBVirtualModelInstanceNature.INSTANCE)) {
-				return new FMLControlledFIBVirtualModelInstanceModuleView(vmi, getController(), this, getController().getModuleLocales());
-			}
-		}
 		if (object instanceof FMLRTVirtualModelInstance) {
 
 			FMLRTVirtualModelInstance vmi = (FMLRTVirtualModelInstance) object;
@@ -249,16 +227,9 @@ public class EAPerspective extends NaturePerspective<EAProjectNature> {
 				return new FMLControlledDiagramModuleView(editor, this);
 			}
 
-			if (vmi.hasNature(FMLControlledFIBVirtualModelInstanceNature.INSTANCE)) {
-				return new FMLControlledFIBVirtualModelInstanceModuleView(vmi, getController(), this, getController().getModuleLocales());
-			}
 		}
 
 		if (object instanceof FlexoConceptInstance) {
-			if (((FlexoConceptInstance) object).hasNature(FMLControlledFIBFlexoConceptInstanceNature.INSTANCE)) {
-				return new FMLControlledFIBFlexoConceptInstanceModuleView((FlexoConceptInstance) object, getController(), this,
-						getController().getModuleLocales());
-			}
 			if (((FlexoConceptInstance) object).getFlexoConcept().getName().equals("Process")) {
 				FMLRTVirtualModelInstance processDiagram = getProcessDiagram((FlexoConceptInstance) object);
 				if (processDiagram != null) {
